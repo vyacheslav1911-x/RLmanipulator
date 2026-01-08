@@ -1,0 +1,22 @@
+[0.817s] Invoking command in '/home/viacheslav/Desktop/manip_ws/src/manipulator_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/viacheslav/Desktop/manip_ws/build/manipulator_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/viacheslav/Desktop/manip_ws/install/manipulator_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/manipulator_description build --build-base /home/viacheslav/Desktop/manip_ws/build/manipulator_description/build install --record /home/viacheslav/Desktop/manip_ws/build/manipulator_description/install.log --single-version-externally-managed install_data
+[1.085s] running egg_info
+[1.106s] writing ../../build/manipulator_description/manipulator_description.egg-info/PKG-INFO
+[1.107s] writing dependency_links to ../../build/manipulator_description/manipulator_description.egg-info/dependency_links.txt
+[1.107s] writing entry points to ../../build/manipulator_description/manipulator_description.egg-info/entry_points.txt
+[1.107s] writing requirements to ../../build/manipulator_description/manipulator_description.egg-info/requires.txt
+[1.107s] writing top-level names to ../../build/manipulator_description/manipulator_description.egg-info/top_level.txt
+[1.150s] reading manifest file '../../build/manipulator_description/manipulator_description.egg-info/SOURCES.txt'
+[1.151s] writing manifest file '../../build/manipulator_description/manipulator_description.egg-info/SOURCES.txt'
+[1.151s] running build
+[1.151s] running build_py
+[1.151s] running install
+[1.157s] running install_lib
+[1.179s] running install_data
+[1.179s] copying launch/urdf_vizualization.launch.py -> /home/viacheslav/Desktop/manip_ws/install/manipulator_description/share/manipulator_description/launch
+[1.179s] running install_egg_info
+[1.200s] removing '/home/viacheslav/Desktop/manip_ws/install/manipulator_description/lib/python3.12/site-packages/manipulator_description-0.0.0-py3.12.egg-info' (and everything under it)
+[1.200s] Copying ../../build/manipulator_description/manipulator_description.egg-info to /home/viacheslav/Desktop/manip_ws/install/manipulator_description/lib/python3.12/site-packages/manipulator_description-0.0.0-py3.12.egg-info
+[1.201s] running install_scripts
+[1.343s] Installing commander script to /home/viacheslav/Desktop/manip_ws/install/manipulator_description/lib/manipulator_description
+[1.343s] writing list of installed files to '/home/viacheslav/Desktop/manip_ws/build/manipulator_description/install.log'
+[1.369s] Invoked command in '/home/viacheslav/Desktop/manip_ws/src/manipulator_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/viacheslav/Desktop/manip_ws/build/manipulator_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/viacheslav/Desktop/manip_ws/install/manipulator_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/manipulator_description build --build-base /home/viacheslav/Desktop/manip_ws/build/manipulator_description/build install --record /home/viacheslav/Desktop/manip_ws/build/manipulator_description/install.log --single-version-externally-managed install_data

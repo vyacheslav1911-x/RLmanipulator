@@ -1,0 +1,2 @@
+[console_scripts]
+commander = manipulator_description.control_logic:main
