@@ -1,6 +1,6 @@
 import rclpy
 from rclpy.node import Node
-
+import math
 from sensor_msgs.msg import JointState
 
 
@@ -13,15 +13,16 @@ class Commander(Node):
         self.i = 0
     def timer_callback(self):
         msg = JointState()
+        msg.header.stamp = self.get_clock().now().to_msg()
         msg.name = ['hip', 'shoulder', 'elbow']
 
-        msg.position = [(100+self.i),1.57, 1.57]
+        msg.position = [(100+self.i),math.sin(self.i*10), math.sin(self.i*10)]
         msg.velocity =[(100+self.i), 1.0, 1.0 ]
         msg.effort = [(100+self.i), 30, 30]
         
         self.publisher_.publish(msg)
         self.get_logger().info(f"Published JointState: {msg.position}")
-        self.i += 1
+        self.i += 0.01
 def main():
     rclpy.init()
     node = Commander()
